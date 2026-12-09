@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: 834469740d2714d4eb3182de9628fa88
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8350948416229902696
+    second: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_0
+  - first:
+      213: -7422027351751855683
+    second: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_1
+  - first:
+      213: 342414510487986716
+    second: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_2
+  - first:
+      213: -703294312900888803
+    second: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_3
+  - first:
+      213: -6858345045419501428
+    second: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_4
+  - first:
+      213: 5212340013041764531
+    second: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_5
+  - first:
+      213: -6188721842924024120
+    second: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_6
+  - first:
+      213: -1761281038258365947
+    second: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_7
+  - first:
+      213: 6359926871490727803
+    second: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_8
+  - first:
+      213: 3144608944181941969
+    second: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_9
+  - first:
+      213: -3517772368293305513
+    second: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_10
+  - first:
+      213: 257547486234484826
+    second: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_11
+  - first:
+      213: -1150636280847964787
+    second: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_12
+  - first:
+      213: -6925434326574688125
+    second: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_13
+  - first:
+      213: -5513164145778660049
+    second: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_14
+  - first:
+      213: -3887161838746754845
+    second: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 178
+        width: 46
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8698efed65784e370800000000000000
+      internalID: 8350948416229902696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_1
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 178
+        width: 46
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1f8997279aff890800000000000000
+      internalID: -7422027351751855683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 178
+        width: 43
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c12639fde2080c400800000000000000
+      internalID: 342414510487986716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_3
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 177
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d177df27c856d36f0800000000000000
+      internalID: -703294312900888803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_4
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 177
+        width: 38
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c88d5bca48342d0a0800000000000000
+      internalID: -6858345045419501428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_5
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 129
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b8c8ed20a3f55840800000000000000
+      internalID: 5212340013041764531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_6
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 129
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce00dae54e3d1aa0800000000000000
+      internalID: -6188721842924024120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_7
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 128
+        width: 42
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a9af43a3cae87e0800000000000000
+      internalID: -1761281038258365947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_8
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 128
+        width: 46
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f8aa41bcff24850800000000000000
+      internalID: 6359926871490727803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_9
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 63
+        width: 46
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d61b738c25e3ab20800000000000000
+      internalID: 3144608944181941969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_10
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 65
+        width: 46
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75361334bac5e2fc0800000000000000
+      internalID: -3517772368293305513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_11
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 74
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a502dcdf21ef29300800000000000000
+      internalID: 257547486234484826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_12
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 63
+        width: 46
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85616e166e1800f0800000000000000
+      internalID: -1150636280847964787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_13
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 65
+        width: 46
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38818392c2ae3ef90800000000000000
+      internalID: -6925434326574688125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_14
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 74
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d617e5b6e4d73b0800000000000000
+      internalID: -5513164145778660049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_15
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 3
+        width: 119
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0ab0917e60e0ac0800000000000000
+      internalID: -3887161838746754845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_0: 8350948416229902696
+      Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_1: -7422027351751855683
+      Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_10: -3517772368293305513
+      Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_11: 257547486234484826
+      Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_12: -1150636280847964787
+      Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_13: -6925434326574688125
+      Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_14: -5513164145778660049
+      Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_15: -3887161838746754845
+      Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_2: 342414510487986716
+      Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_3: -703294312900888803
+      Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_4: -6858345045419501428
+      Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_5: 5212340013041764531
+      Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_6: -6188721842924024120
+      Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_7: -1761281038258365947
+      Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_8: 6359926871490727803
+      Arcade - TwinBee Yahho!_ Fushigi no Kuni de Oabare!! - Enemies - Black TwinBee_9: 3144608944181941969
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
