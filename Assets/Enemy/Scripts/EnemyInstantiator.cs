@@ -11,6 +11,7 @@ public class EnemyInstantiator : MonoBehaviour
     [SerializeField] GameObject enemyPrefab1;
     [SerializeField] GameObject enemyPrefab2;
     [SerializeField] GameObject enemyPrefab3;
+    [SerializeField] GameObject enemyPrefab4;
 
     [Header("SpawnArea")]
     [SerializeField] Transform topLeft;
@@ -26,7 +27,7 @@ public class EnemyInstantiator : MonoBehaviour
     {
         while (true)
         {
-            yield return new WaitForSeconds(1.2f);
+            yield return new WaitForSeconds(Random.Range(0.9f,1.5f));
             float randX = Random.Range(topLeft.position.x, bottomRight.position.x);
             float randY = Random.Range(topLeft.position.y, bottomRight.position.y);
 
@@ -45,6 +46,9 @@ public class EnemyInstantiator : MonoBehaviour
                     break;
                 case 3:
                     Instantiate(enemyPrefab3, instantiationPosition, Quaternion.identity);
+                    break;
+                case 4:
+                    Instantiate(enemyPrefab4, instantiationPosition, Quaternion.identity);
                     break;
                 default:
                     Instantiate(enemyPrefab, instantiationPosition, Quaternion.identity);

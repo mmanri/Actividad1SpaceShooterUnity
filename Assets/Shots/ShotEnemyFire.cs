@@ -13,7 +13,7 @@ public class ShotEnemyFire : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.tag == "player" || collision.tag == "playerBillet")
+        if (collision.tag == "player" || collision.tag == "playerBullet")
         {
             Destroy(gameObject);
         }

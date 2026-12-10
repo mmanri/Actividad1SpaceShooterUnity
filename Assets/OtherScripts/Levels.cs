@@ -10,7 +10,7 @@ public class Levels : MonoBehaviour
     [SerializeField] TMP_Text enemiesUI;
 
     public int level = 1;
-    public int enemiesLeft = 10;
+    public int enemiesLeft = 8;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -30,7 +30,7 @@ public class Levels : MonoBehaviour
                 {
                     level = 2;
                     levelUI.text = level.ToString();
-                    enemiesLeft = 15;
+                    enemiesLeft = 10;
                     enemiesUI.text = enemiesLeft.ToString();
                 }
                 break;
@@ -39,7 +39,7 @@ public class Levels : MonoBehaviour
                 {
                     level = 3;
                     levelUI.text = level.ToString();
-                    enemiesLeft = 20;
+                    enemiesLeft = 12;
                     enemiesUI.text = enemiesLeft.ToString();
                 }
                 break;
@@ -48,7 +48,7 @@ public class Levels : MonoBehaviour
                 {
                     level = 4;
                     levelUI.text = level.ToString();
-                    enemiesLeft = 25;
+                    enemiesLeft = 15;
                     enemiesUI.text = enemiesLeft.ToString();
                 }
                 break;
@@ -57,7 +57,7 @@ public class Levels : MonoBehaviour
                 {
                     level = 5;
                     levelUI.text = level.ToString();
-                    enemiesUI.text = enemiesLeft.ToString();
+                    enemiesUI.text = "Only the boss!";
                 }
                 break;
         }
