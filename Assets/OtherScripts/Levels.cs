@@ -26,7 +26,7 @@ public class Levels : MonoBehaviour
         switch (level)
         {
             case 1:
-                if (enemiesLeft == 0)
+                if (enemiesLeft <= 0)
                 {
                     level = 2;
                     levelUI.text = level.ToString();
@@ -35,7 +35,7 @@ public class Levels : MonoBehaviour
                 }
                 break;
             case 2:
-                if (enemiesLeft == 0)
+                if (enemiesLeft <= 0)
                 {
                     level = 3;
                     levelUI.text = level.ToString();
@@ -44,7 +44,7 @@ public class Levels : MonoBehaviour
                 }
                 break;
             case 3:
-                if (enemiesLeft == 0)
+                if (enemiesLeft <= 0)
                 {
                     level = 4;
                     levelUI.text = level.ToString();
@@ -53,7 +53,7 @@ public class Levels : MonoBehaviour
                 }
                 break;
             case 4:
-                if (enemiesLeft == 0)
+                if (enemiesLeft <= 0)
                 {
                     level = 5;
                     levelUI.text = level.ToString();

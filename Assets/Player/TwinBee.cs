@@ -17,16 +17,23 @@ public class TwinBee : MonoBehaviour
     [SerializeField] InputActionReference bomb;
 
     [Header("UI")]
-
     [SerializeField] Image Life;
     [SerializeField] Image Life1;
     [SerializeField] Image Life2;
 
+    [Header("Shield")]
+    [SerializeField] SpriteRenderer shieldSprite;
 
+    //powerups
     public bool tripleShot = false;
     public float tripleShotTimer = 0;
+    public bool shield = false;
+    public bool rapidFire;
+    public float rapidFireTimer;
 
     public int playerLives;
+    private float shotDelay;
+    private float initialDelay;
 
     public bool gameOver;
 
@@ -48,6 +55,8 @@ public class TwinBee : MonoBehaviour
         shot.action.started += OnShot;
 
         playerLives = 3;
+        initialDelay = 0.5f;
+        shotDelay = initialDelay;
 
     }
 
@@ -63,6 +72,7 @@ public class TwinBee : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        //powerups
         if (tripleShot)
         {
             tripleShotTimer -= Time.deltaTime;
@@ -72,7 +82,25 @@ public class TwinBee : MonoBehaviour
             }
         }
 
-        transform.position += (Vector3)(rawmovement * 10f) * Time.deltaTime;
+        if (rapidFire)
+        {
+            shotDelay = 0;
+            rapidFireTimer -= Time.deltaTime;
+            if (rapidFireTimer <= 0)
+            {
+
+               rapidFire = false;
+               shotDelay = initialDelay;
+            }
+        }
+
+        if (shield)
+        {
+            shieldSprite.enabled = true;
+        }
+
+        //shot
+        shotDelay -= Time.deltaTime;
          if (mustShot)
         {
             mustShot = false;
@@ -84,7 +112,11 @@ public class TwinBee : MonoBehaviour
             }
         }
 
-         if (gameOver)
+         //movement
+        transform.position += (Vector3)(rawmovement * 10f) * Time.deltaTime;
+
+        //gameover
+        if (gameOver)
         {
            // OnDisable();
         }
@@ -94,7 +126,13 @@ public class TwinBee : MonoBehaviour
     {
         if (collision.tag == "enemy")
         {
-            if (playerLives > 0)
+            if (shield)
+            {
+                shield= false;
+                shieldSprite.enabled = false;
+
+            }
+            else if (playerLives > 0)
             {
                 playerLives = playerLives - 1;
                 switch (playerLives)
@@ -141,6 +179,10 @@ public class TwinBee : MonoBehaviour
     bool mustShot = false;
     private void OnShot(InputAction.CallbackContext obj )
     {
-        mustShot=true;
+        if (shotDelay <= 0)
+        {
+            mustShot = true;
+            shotDelay = initialDelay;
+        }
     }
 }

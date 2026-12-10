@@ -11,6 +11,8 @@ public class Enemy : MonoBehaviour
 
     [Header("Powerups")]
     [SerializeField] GameObject tripleShot;
+    [SerializeField] GameObject shield;
+     [SerializeField] GameObject rapidFire;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -39,14 +41,21 @@ public class Enemy : MonoBehaviour
 
         if ((collision.tag == "player") || (collision.tag == "playerBullet"))
         {
-            int roll = Random.Range(0, 10);
-            print(roll);
+            int roll = Random.Range(0, 15);
+
             switch (roll)
             {
-                case 9:
+                case 10:
                     Instantiate(tripleShot, gameObject.transform.position, Quaternion.identity);
                     break;
+                case 9:
+                    Instantiate(shield, gameObject.transform.position, Quaternion.identity);
+                    break;
+                case 8:
+                    Instantiate(rapidFire, gameObject.transform.position, Quaternion.identity);
+                    break;
             }
+
 
             levels.enemiesLeft -= 1;
             enemiesUI.text = levels.enemiesLeft.ToString();

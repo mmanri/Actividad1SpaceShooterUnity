@@ -27,8 +27,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: 1, w: 0.00000020861623}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 4.02, y: 4.02, z: 4.02}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 6830341416199610617}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 180}
@@ -81,8 +81,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 2858025948539799158, guid: 74c3603445cb9ee4797aff1d0265c20c, type: 3}
-  m_Color: {r: 1, g: 0, b: 0, a: 1}
+  m_Sprite: {fileID: -5718858862578831037, guid: 160a2b468a69d6b41b0b70778cf77b63, type: 3}
+  m_Color: {r: 1, g: 0.76037735, b: 0.76037735, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -236,5 +236,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
   speed: -8
-  levels: {fileID: 0}
   tripleShot: {fileID: 7609503433139325167, guid: 37cdbe6ee5e7d1541b6e75bba999678d, type: 3}
+  shield: {fileID: 3209891210478151492, guid: fe1eb7f821a2ae14d97b5b58f4586645, type: 3}
+  rapidFire: {fileID: 8415990523070071289, guid: b4976bcb3fdb29043bb27ed2d04fd12b, type: 3}

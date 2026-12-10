@@ -2,6 +2,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UIElements;
+using static UnityEngine.Rendering.DebugUI;
 
 public class EnemyFire : MonoBehaviour
 {
@@ -20,6 +21,8 @@ public class EnemyFire : MonoBehaviour
 
     [Header("Powerups")]
     [SerializeField] GameObject tripleShot;
+    [SerializeField] GameObject shield;
+    [SerializeField] GameObject rapidFire;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -55,17 +58,23 @@ public class EnemyFire : MonoBehaviour
             Destroy(gameObject);
         }
 
-        if ((collision.tag == "player") || (collision.tag == "playerBullet")){
-            int roll = Random.Range(0, 10);
-            print(roll);
-            switch (roll)
+        if ((collision.tag == "player") || (collision.tag == "playerBullet"))
             {
-                case 9:
-                    Instantiate(tripleShot, gameObject.transform.position, Quaternion.identity);
-                    break;
-            }
+                int roll = Random.Range(0, 15);
 
-            levels.enemiesLeft -= 1;
+                switch (roll)
+                {
+                    case 10:
+                        Instantiate(tripleShot, gameObject.transform.position, Quaternion.identity);
+                        break;
+                    case 9:
+                        Instantiate(shield, gameObject.transform.position, Quaternion.identity);
+                        break;
+                    case 8:
+                        Instantiate(rapidFire, gameObject.transform.position, Quaternion.identity);
+                        break;
+                }
+                levels.enemiesLeft -= 1;
             enemiesUI.text = levels.enemiesLeft.ToString();
 
             Destroy(gameObject);

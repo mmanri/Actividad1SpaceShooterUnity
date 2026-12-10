@@ -1,0 +1,3980 @@
+fileFormatVersion: 2
+guid: c2cd98f1b4ebaa34f92193fdd45f35bc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1305603524616217859
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_0
+  - first:
+      213: 4751904058909811500
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_1
+  - first:
+      213: 9204412843979398589
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_2
+  - first:
+      213: 3248573996793669039
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_3
+  - first:
+      213: 2634901538726446632
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_4
+  - first:
+      213: 6802260872381329016
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_5
+  - first:
+      213: -7881033602014481044
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_6
+  - first:
+      213: 7293595654225454001
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_7
+  - first:
+      213: -6099091154044380856
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_8
+  - first:
+      213: -8594301417914630687
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_9
+  - first:
+      213: -2994262305486914208
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_10
+  - first:
+      213: 7803448263226952198
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_11
+  - first:
+      213: -3261356451767973351
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_12
+  - first:
+      213: -3392413564343987636
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_13
+  - first:
+      213: -2814930251302733774
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_14
+  - first:
+      213: -5232580979330786626
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_15
+  - first:
+      213: -2465041172978174493
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_16
+  - first:
+      213: -6649780648005688163
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_17
+  - first:
+      213: -9117391615967922449
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_18
+  - first:
+      213: -2840579945178986762
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_19
+  - first:
+      213: 7624502460277071587
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_20
+  - first:
+      213: 7835697405272649511
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_21
+  - first:
+      213: 4820630045901291020
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_22
+  - first:
+      213: -829974619482133163
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_23
+  - first:
+      213: -175304105321734525
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_24
+  - first:
+      213: -5181859076580932800
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_25
+  - first:
+      213: -8630951576169126366
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_26
+  - first:
+      213: -4755899041904227119
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_27
+  - first:
+      213: -2925986348102485785
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_28
+  - first:
+      213: -7447073302446839964
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_29
+  - first:
+      213: 7385772409112225027
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_30
+  - first:
+      213: 8661068030196324264
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_31
+  - first:
+      213: -5748520430405246815
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_32
+  - first:
+      213: 7508566404897671785
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_33
+  - first:
+      213: 2839010511962164871
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_34
+  - first:
+      213: 5122889207091900397
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_35
+  - first:
+      213: -5015997449534582967
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_36
+  - first:
+      213: 6077477276256057469
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_37
+  - first:
+      213: 8733511042572080617
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_38
+  - first:
+      213: 5546052779630412005
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_39
+  - first:
+      213: -1856890350363404441
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_40
+  - first:
+      213: 5752517749215474603
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_41
+  - first:
+      213: 8822338345083441702
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_42
+  - first:
+      213: -4642899698361203306
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_43
+  - first:
+      213: 5548400384794888224
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_44
+  - first:
+      213: -255351799472304179
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_45
+  - first:
+      213: 487302514403529368
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_46
+  - first:
+      213: -7594040801740104003
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_47
+  - first:
+      213: 6393320943426815722
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_48
+  - first:
+      213: 6526345663122480399
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_49
+  - first:
+      213: 6343919902183839168
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_50
+  - first:
+      213: -7130828028085127131
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_51
+  - first:
+      213: -3130182063605848606
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_52
+  - first:
+      213: -1640052218402613130
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_53
+  - first:
+      213: 4533640157264457810
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_54
+  - first:
+      213: 6356254397066091467
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_55
+  - first:
+      213: 2270355546917172491
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_56
+  - first:
+      213: 5190218145276869192
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_57
+  - first:
+      213: -4862726360728958057
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_58
+  - first:
+      213: 8553459719612466870
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_59
+  - first:
+      213: -573151372149211276
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_60
+  - first:
+      213: 8759391040620056550
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_61
+  - first:
+      213: 792059308319356362
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_62
+  - first:
+      213: -7011198699901003391
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_63
+  - first:
+      213: 4737712587990619860
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_64
+  - first:
+      213: -1137353679109800443
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_65
+  - first:
+      213: -2850455582248440355
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_66
+  - first:
+      213: 3556204649271648849
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_67
+  - first:
+      213: 183013555415347090
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_68
+  - first:
+      213: -6422507647179269556
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_69
+  - first:
+      213: -3357271795153640780
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_70
+  - first:
+      213: 3975319850461808542
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_71
+  - first:
+      213: 2773478640249303046
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_72
+  - first:
+      213: -3373342077581918904
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_73
+  - first:
+      213: 6724595837605065697
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_74
+  - first:
+      213: -3874296950935886970
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_75
+  - first:
+      213: 4236875329599967933
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_76
+  - first:
+      213: -5233406463874326999
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_77
+  - first:
+      213: -257481836338815113
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_78
+  - first:
+      213: 593171102672694626
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_79
+  - first:
+      213: 2081602017531691376
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_80
+  - first:
+      213: 6017777393538691758
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_81
+  - first:
+      213: -3250577275251321525
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_82
+  - first:
+      213: -4421805746537524949
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_83
+  - first:
+      213: 6423697329938090967
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_84
+  - first:
+      213: 8050072905787934637
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_85
+  - first:
+      213: 3235593922461884964
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_86
+  - first:
+      213: 841721869937695298
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_87
+  - first:
+      213: 738361356173525663
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_88
+  - first:
+      213: 5757805697785917986
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_89
+  - first:
+      213: 703981227325513758
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_90
+  - first:
+      213: -3653663891342318569
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_91
+  - first:
+      213: 9193031995518655326
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_92
+  - first:
+      213: 6117605614765126307
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_93
+  - first:
+      213: 7505714541226384899
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_94
+  - first:
+      213: -9138728523706427619
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_95
+  - first:
+      213: -1739073079731374644
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_96
+  - first:
+      213: 1831729325577291393
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_97
+  - first:
+      213: 8177906523793722028
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_98
+  - first:
+      213: 2386717640491740914
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_99
+  - first:
+      213: -4132486444338356550
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_100
+  - first:
+      213: 5926970188156064749
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_101
+  - first:
+      213: -5726918215844001664
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_102
+  - first:
+      213: -7307982139669158667
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_103
+  - first:
+      213: -8613393199186025405
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_104
+  - first:
+      213: -979753058009121912
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_105
+  - first:
+      213: -7209345542269255023
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_106
+  - first:
+      213: 5058424806802679003
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_107
+  - first:
+      213: -4406811316402161085
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_108
+  - first:
+      213: -6662961651943506714
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_109
+  - first:
+      213: 1410524351028575251
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_110
+  - first:
+      213: -7927969290720447081
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_111
+  - first:
+      213: 3364234392557273118
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_112
+  - first:
+      213: -5358902881087032042
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_113
+  - first:
+      213: 3049989162406526061
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_114
+  - first:
+      213: -3983225647593884410
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_115
+  - first:
+      213: -613752217959078992
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_116
+  - first:
+      213: -7583470553529091277
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_117
+  - first:
+      213: 624987674378073009
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_118
+  - first:
+      213: -8688953008727826859
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_119
+  - first:
+      213: -2815588034596038872
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_120
+  - first:
+      213: -569216105489135709
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_121
+  - first:
+      213: -5938403817678913191
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_122
+  - first:
+      213: -8336815837736418606
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_123
+  - first:
+      213: -8285084162438496776
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_124
+  - first:
+      213: -7057492568916112791
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_125
+  - first:
+      213: -3500196837914749560
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_126
+  - first:
+      213: -8516108486340531011
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_127
+  - first:
+      213: -3648575459656259082
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_128
+  - first:
+      213: 2222225016677673341
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_129
+  - first:
+      213: -6549515726018909350
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_130
+  - first:
+      213: -1040997989794220999
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_131
+  - first:
+      213: -3473076717748526118
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_132
+  - first:
+      213: -784403339951248034
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_133
+  - first:
+      213: -9017360335782706993
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_134
+  - first:
+      213: -317101974852474946
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_135
+  - first:
+      213: 599361573681741495
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_136
+  - first:
+      213: 3235890331728262560
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_137
+  - first:
+      213: 951022837496033258
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_138
+  - first:
+      213: 2973568495855671877
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_139
+  - first:
+      213: -1047063469807853347
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_140
+  - first:
+      213: 524990603050604479
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_141
+  - first:
+      213: -91431300973986516
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_142
+  - first:
+      213: 598874198461027431
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_143
+  - first:
+      213: 4091222446536440888
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_144
+  - first:
+      213: -4129020864488178503
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_145
+  - first:
+      213: -6173354051127211033
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_146
+  - first:
+      213: -75000481889041130
+    second: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_147
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 195
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa90c1038091ede0800000000000000
+      internalID: -1305603524616217859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_1
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 195
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c236e0e909722f140800000000000000
+      internalID: 4751904058909811500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_2
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 195
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbd5f6be6b4acbf70800000000000000
+      internalID: 9204412843979398589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_3
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 200
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa52571a6d0451d20800000000000000
+      internalID: 3248573996793669039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_4
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 199
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8268be93dfc019420800000000000000
+      internalID: 2634901538726446632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_5
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 199
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ee3d7393c766e50800000000000000
+      internalID: 6802260872381329016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_6
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 199
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c657209c1b1f0a290800000000000000
+      internalID: -7881033602014481044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_7
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 200
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b3e079ba9e083560800000000000000
+      internalID: 7293595654225454001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_8
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 201
+        width: 28
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8491576e8ecab5ba0800000000000000
+      internalID: -6099091154044380856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_9
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 201
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1edff8c1568eab880800000000000000
+      internalID: -8594301417914630687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_10
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 202
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06d3c152c4e3276d0800000000000000
+      internalID: -2994262305486914208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_11
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 204
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a08c8d9da6b4c60800000000000000
+      internalID: 7803448263226952198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_12
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 205
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a017626955db2d0800000000000000
+      internalID: -3261356451767973351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_13
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 200
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c425f0646d9bbe0d0800000000000000
+      internalID: -3392413564343987636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_14
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 202
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238799fb9db5fe8d0800000000000000
+      internalID: -2814930251302733774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_15
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 173
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebad58c92532267b0800000000000000
+      internalID: -5232580979330786626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_16
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 174
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e57cef0d1a6acdd0800000000000000
+      internalID: -2465041172978174493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_17
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 175
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d94aa519bbb37b3a0800000000000000
+      internalID: -6649780648005688163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_18
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 175
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe67b1c91a4887180800000000000000
+      internalID: -9117391615967922449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_19
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 176
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f60283079b3498d0800000000000000
+      internalID: -2840579945178986762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_20
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 174
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee18ed579cafc960800000000000000
+      internalID: 7624502460277071587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_21
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 175
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72fe9b8564dfdbc60800000000000000
+      internalID: 7835697405272649511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_22
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 175
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0e75876c7156e240800000000000000
+      internalID: 4820630045901291020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_23
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 175
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d6d212b765b74f0800000000000000
+      internalID: -829974619482133163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_24
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 176
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e51a258d1319df0800000000000000
+      internalID: -175304105321734525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_25
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 172
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0438240ef965618b0800000000000000
+      internalID: -5181859076580932800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_26
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 173
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22667dc2543b83880800000000000000
+      internalID: -8630951576169126366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_27
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 174
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc8dabe407affdb0800000000000000
+      internalID: -4755899041904227119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_28
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 176
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e875bf3beec467d0800000000000000
+      internalID: -2925986348102485785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_29
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 176
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4676c57a94ea6a890800000000000000
+      internalID: -7447073302446839964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_30
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 179
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 305e305efd88f7660800000000000000
+      internalID: 7385772409112225027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_31
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 147
+        width: 27
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a718533c7b423870800000000000000
+      internalID: 8661068030196324264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_32
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 138
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0ae9120272930b0800000000000000
+      internalID: -5748520430405246815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_33
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 138
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a8b58fc59c33860800000000000000
+      internalID: 7508566404897671785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_34
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 137
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78eca17d401366720800000000000000
+      internalID: 2839010511962164871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_35
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 137
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: def25647798281740800000000000000
+      internalID: 5122889207091900397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_36
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 153
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94fc93245e8936ab0800000000000000
+      internalID: -5015997449534582967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_37
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 153
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7830c50269875450800000000000000
+      internalID: 6077477276256057469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_38
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 154
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e5d576650aa33970800000000000000
+      internalID: 8733511042572080617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_39
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 160
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0407b6e9987fc40800000000000000
+      internalID: 5546052779630412005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_40
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 154
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7671db780100b36e0800000000000000
+      internalID: -1856890350363404441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_41
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 160
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba33e1e2a6c05df40800000000000000
+      internalID: 5752517749215474603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_42
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 143
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 622910b6bfd3f6a70800000000000000
+      internalID: 8822338345083441702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_43
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 145
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695896fc25b119fb0800000000000000
+      internalID: -4642899698361203306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_44
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 147
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0280757d0c0effc40800000000000000
+      internalID: 5548400384794888224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_45
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 137
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf42bb24eec47cf0800000000000000
+      internalID: -255351799472304179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_46
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 133
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8925d251e0f33c600800000000000000
+      internalID: 487302514403529368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_47
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 134
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe5572302c8c9690800000000000000
+      internalID: -7594040801740104003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_48
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 134
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae645085683a9b850800000000000000
+      internalID: 6393320943426815722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_49
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 134
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d93d37dcc329a50800000000000000
+      internalID: 6526345663122480399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_50
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 108
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c5d23d1a812a0850800000000000000
+      internalID: 6343919902183839168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_51
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 100
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528369f60b53a0d90800000000000000
+      internalID: -7130828028085127131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_52
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 112
+        width: 29
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e569706ffb5f84d0800000000000000
+      internalID: -3130182063605848606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_53
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 110
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678550d523d5d39e0800000000000000
+      internalID: -1640052218402613130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_54
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 108
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250b139e3b9baee30800000000000000
+      internalID: 4533640157264457810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_55
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 107
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb932f72b3f53850800000000000000
+      internalID: 6356254397066091467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_56
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 101
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05f5df475ce18f10800000000000000
+      internalID: 2270355546917172491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_57
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 112
+        width: 29
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ab30877eb570840800000000000000
+      internalID: 5190218145276869192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_58
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 110
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b82d48320248cb0800000000000000
+      internalID: -4862726360728958057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_59
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 108
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b60d1cfb4ef3b670800000000000000
+      internalID: 8553459719612466870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_60
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 107
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47fb48c1dd1cb08f0800000000000000
+      internalID: -573151372149211276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_61
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 101
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6efc5e00ebb9f8970800000000000000
+      internalID: 8759391040620056550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_62
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 95
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5ba619eb5fdfa00800000000000000
+      internalID: 792059308319356362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_63
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 95
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18958baede733be90800000000000000
+      internalID: -7011198699901003391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_64
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 99
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d6d31f4f7cbfb140800000000000000
+      internalID: 4737712587990619860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_65
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 104
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e3da4dade4730f0800000000000000
+      internalID: -1137353679109800443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_66
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 89
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd6d0410c52178d0800000000000000
+      internalID: -2850455582248440355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_67
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 86
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 152ed64794d2a5130800000000000000
+      internalID: 3556204649271648849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_68
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 85
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29fec97ebd13a8200800000000000000
+      internalID: 183013555415347090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_69
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 92
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a56a2a25baed6a0800000000000000
+      internalID: -6422507647179269556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_70
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 88
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b2ed6307139861d0800000000000000
+      internalID: -3357271795153640780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_71
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 33
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97c553875c2b2730800000000000000
+      internalID: 3975319850461808542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_72
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 33
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6007138f0206d7620800000000000000
+      internalID: 2773478640249303046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_73
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 58
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84df9dfc04b7f21d0800000000000000
+      internalID: -3373342077581918904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_74
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 71
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e3358e2940925d50800000000000000
+      internalID: 6724595837605065697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_75
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 63
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6836615337bbb3ac0800000000000000
+      internalID: -3874296950935886970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_76
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 67
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db21c621aa76cca30800000000000000
+      internalID: 4236875329599967933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_77
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 41
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e99838c843f57b0800000000000000
+      internalID: -5233406463874326999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_78
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 41
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77fd8e052ad3d6cf0800000000000000
+      internalID: -257481836338815113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_79
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 58
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d25d1a9fd5b3800800000000000000
+      internalID: 593171102672694626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_80
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 55
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07186b2910653ec10800000000000000
+      internalID: 2081602017531691376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_81
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 62
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea2ff37e7a0738350800000000000000
+      internalID: 6017777393538691758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_82
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 51
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4510b1c031a3e2d0800000000000000
+      internalID: -3250577275251321525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_83
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 52
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2199dbe91792a2c0800000000000000
+      internalID: -4421805746537524949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_84
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 49
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dbc597ffae852950800000000000000
+      internalID: 6423697329938090967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_85
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 48
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da78c7d18aa97bf60800000000000000
+      internalID: 8050072905787934637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_86
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 20
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 422e0c1978327ec20800000000000000
+      internalID: 3235593922461884964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_87
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 20
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a5051c4956eab00800000000000000
+      internalID: 841721869937695298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_88
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 20
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92499ecdbf2f3a00800000000000000
+      internalID: 738361356173525663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_89
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 20
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222ff36a6c5d7ef40800000000000000
+      internalID: 5757805697785917986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_90
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 20
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10e747423b05c900800000000000000
+      internalID: 703981227325513758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_91
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 20
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 714aedb7c049b4dc0800000000000000
+      internalID: -3653663891342318569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_92
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 20
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5b90b5a4e5349f70800000000000000
+      internalID: 9193031995518655326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_93
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 20
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a2b208e4e916e450800000000000000
+      internalID: 6117605614765126307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_94
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 20
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e5847bb97a92860800000000000000
+      internalID: 7505714541226384899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_95
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 20
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d179fb5a3d6bc2180800000000000000
+      internalID: -9138728523706427619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_96
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 20
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc5ba2c7f329dd7e0800000000000000
+      internalID: -1739073079731374644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_97
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 20
+        width: 25
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18643bfdd1c9b6910800000000000000
+      internalID: 1831729325577291393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_98
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 18
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa031da7a2cd7170800000000000000
+      internalID: 8177906523793722028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_99
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 18
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fe2ba47c035f1120800000000000000
+      internalID: 2386717640491740914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_100
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 20
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe5816497576a6c0800000000000000
+      internalID: -4132486444338356550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_101
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 20
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de35f53dbf3d04250800000000000000
+      internalID: 5926970188156064749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_102
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 20
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08887e6a936e580b0800000000000000
+      internalID: -5726918215844001664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_103
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 18
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f4ee1c96f4d49a90800000000000000
+      internalID: -7307982139669158667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_104
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 20
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34460c36584177880800000000000000
+      internalID: -8613393199186025405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_105
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 19
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88b73c1e8c73762f0800000000000000
+      internalID: -979753058009121912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_106
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 20
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 192cef11d6243fb90800000000000000
+      internalID: -7209345542269255023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_107
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 20
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd46f74af82233640800000000000000
+      internalID: 5058424806802679003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_108
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 18
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34a7dadb47cd7d2c0800000000000000
+      internalID: -4406811316402161085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_109
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 20
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec7bdfeda76883a0800000000000000
+      internalID: -6662961651943506714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_110
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 20
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31cb81a8c60339310800000000000000
+      internalID: 1410524351028575251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_111
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 20
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 795f66c2fe13af190800000000000000
+      internalID: -7927969290720447081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_112
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 20
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1047850b5920be20800000000000000
+      internalID: 3364234392557273118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_113
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 18
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6157dfae83a51a5b0800000000000000
+      internalID: -5358902881087032042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_114
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 20
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c3802dbfcb35a20800000000000000
+      internalID: 3049989162406526061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_115
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 20
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 605f0f6a06db8b8c0800000000000000
+      internalID: -3983225647593884410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_116
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 20
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3e07c0c938b77f0800000000000000
+      internalID: -613752217959078992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_117
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 8
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33b7344e5b912c690800000000000000
+      internalID: -7583470553529091277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_118
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 8
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b37d408af66ca800800000000000000
+      internalID: 624987674378073009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_119
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 6
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e57bc4643aa6780800000000000000
+      internalID: -8688953008727826859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_120
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 6
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8271014a9950de8d0800000000000000
+      internalID: -2815588034596038872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_121
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 6
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a783e7c7fcb918f0800000000000000
+      internalID: -569216105489135709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_122
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 8
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951cc6ad03d869da0800000000000000
+      internalID: -5938403817678913191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_123
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 8
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2ced97a2ead4c80800000000000000
+      internalID: -8336815837736418606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_124
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 8
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd73abb9d7750d80800000000000000
+      internalID: -8285084162438496776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_125
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 8
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96acbc896efbe0e90800000000000000
+      internalID: -7057492568916112791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_126
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 8
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8855520558dcc6fc0800000000000000
+      internalID: -3500196837914749560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_127
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 8
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbcabf2b374b0d980800000000000000
+      internalID: -8516108486340531011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_128
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 8
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f92bfe43f7ad5dc0800000000000000
+      internalID: -3648575459656259082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_129
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 8
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d792f0af0ede6de10800000000000000
+      internalID: 2222225016677673341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_130
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 8
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5beec3e5227b15a0800000000000000
+      internalID: -6549515726018909350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_131
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 8
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9347b6ef7d1ad81f0800000000000000
+      internalID: -1040997989794220999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_132
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 8
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad36be850272dcfc0800000000000000
+      internalID: -3473076717748526118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_133
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 8
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d6399715d3d15f0800000000000000
+      internalID: -784403339951248034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_134
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 8
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc089f5fc86ebd280800000000000000
+      internalID: -9017360335782706993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_135
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 8
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb7e7571f6d699bf0800000000000000
+      internalID: -317101974852474946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_136
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 8
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7beb15bfc2c515800800000000000000
+      internalID: 599361573681741495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_137
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 8
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5b8cabc1138ec20800000000000000
+      internalID: 3235890331728262560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_138
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 8
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef2c326b36b23d00800000000000000
+      internalID: 951022837496033258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_139
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 8
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a15c6dacc344920800000000000000
+      internalID: 2973568495855671877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_140
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 8
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd0a0d062551871f0800000000000000
+      internalID: -1047063469807853347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_141
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 8
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7df350c24294700800000000000000
+      internalID: 524990603050604479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_142
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 8
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2df71857bb2bbef0800000000000000
+      internalID: -91431300973986516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_143
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 8
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7649a6819e0af4800800000000000000
+      internalID: 598874198461027431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_144
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 8
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83cb8ee8321f6c830800000000000000
+      internalID: 4091222446536440888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_145
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 8
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc71067665c2b6c0800000000000000
+      internalID: -4129020864488178503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_146
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 8
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb08d5c237d35aa0800000000000000
+      internalID: -6173354051127211033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_147
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 6
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6154507857b85fef0800000000000000
+      internalID: -75000481889041130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_0: -1305603524616217859
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_1: 4751904058909811500
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_10: -2994262305486914208
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_100: -4132486444338356550
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_101: 5926970188156064749
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_102: -5726918215844001664
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_103: -7307982139669158667
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_104: -8613393199186025405
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_105: -979753058009121912
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_106: -7209345542269255023
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_107: 5058424806802679003
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_108: -4406811316402161085
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_109: -6662961651943506714
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_11: 7803448263226952198
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_110: 1410524351028575251
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_111: -7927969290720447081
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_112: 3364234392557273118
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_113: -5358902881087032042
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_114: 3049989162406526061
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_115: -3983225647593884410
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_116: -613752217959078992
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_117: -7583470553529091277
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_118: 624987674378073009
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_119: -8688953008727826859
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_12: -3261356451767973351
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_120: -2815588034596038872
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_121: -569216105489135709
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_122: -5938403817678913191
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_123: -8336815837736418606
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_124: -8285084162438496776
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_125: -7057492568916112791
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_126: -3500196837914749560
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_127: -8516108486340531011
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_128: -3648575459656259082
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_129: 2222225016677673341
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_13: -3392413564343987636
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_130: -6549515726018909350
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_131: -1040997989794220999
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_132: -3473076717748526118
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_133: -784403339951248034
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_134: -9017360335782706993
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_135: -317101974852474946
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_136: 599361573681741495
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_137: 3235890331728262560
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_138: 951022837496033258
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_139: 2973568495855671877
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_14: -2814930251302733774
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_140: -1047063469807853347
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_141: 524990603050604479
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_142: -91431300973986516
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_143: 598874198461027431
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_144: 4091222446536440888
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_145: -4129020864488178503
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_146: -6173354051127211033
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_147: -75000481889041130
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_15: -5232580979330786626
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_16: -2465041172978174493
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_17: -6649780648005688163
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_18: -9117391615967922449
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_19: -2840579945178986762
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_2: 9204412843979398589
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_20: 7624502460277071587
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_21: 7835697405272649511
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_22: 4820630045901291020
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_23: -829974619482133163
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_24: -175304105321734525
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_25: -5181859076580932800
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_26: -8630951576169126366
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_27: -4755899041904227119
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_28: -2925986348102485785
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_29: -7447073302446839964
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_3: 3248573996793669039
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_30: 7385772409112225027
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_31: 8661068030196324264
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_32: -5748520430405246815
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_33: 7508566404897671785
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_34: 2839010511962164871
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_35: 5122889207091900397
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_36: -5015997449534582967
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_37: 6077477276256057469
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_38: 8733511042572080617
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_39: 5546052779630412005
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_4: 2634901538726446632
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_40: -1856890350363404441
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_41: 5752517749215474603
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_42: 8822338345083441702
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_43: -4642899698361203306
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_44: 5548400384794888224
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_45: -255351799472304179
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_46: 487302514403529368
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_47: -7594040801740104003
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_48: 6393320943426815722
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_49: 6526345663122480399
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_5: 6802260872381329016
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_50: 6343919902183839168
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_51: -7130828028085127131
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_52: -3130182063605848606
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_53: -1640052218402613130
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_54: 4533640157264457810
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_55: 6356254397066091467
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_56: 2270355546917172491
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_57: 5190218145276869192
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_58: -4862726360728958057
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_59: 8553459719612466870
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_6: -7881033602014481044
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_60: -573151372149211276
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_61: 8759391040620056550
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_62: 792059308319356362
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_63: -7011198699901003391
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_64: 4737712587990619860
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_65: -1137353679109800443
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_66: -2850455582248440355
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_67: 3556204649271648849
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_68: 183013555415347090
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_69: -6422507647179269556
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_7: 7293595654225454001
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_70: -3357271795153640780
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_71: 3975319850461808542
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_72: 2773478640249303046
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_73: -3373342077581918904
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_74: 6724595837605065697
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_75: -3874296950935886970
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_76: 4236875329599967933
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_77: -5233406463874326999
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_78: -257481836338815113
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_79: 593171102672694626
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_8: -6099091154044380856
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_80: 2081602017531691376
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_81: 6017777393538691758
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_82: -3250577275251321525
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_83: -4421805746537524949
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_84: 6423697329938090967
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_85: 8050072905787934637
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_86: 3235593922461884964
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_87: 841721869937695298
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_88: 738361356173525663
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_89: 5757805697785917986
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_9: -8594301417914630687
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_90: 703981227325513758
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_91: -3653663891342318569
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_92: 9193031995518655326
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_93: 6117605614765126307
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_94: 7505714541226384899
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_95: -9138728523706427619
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_96: -1739073079731374644
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_97: 1831729325577291393
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_98: 8177906523793722028
+      TurboGrafx-16 - Nexzr (JPN) - Player ship - Slasher_99: 2386717640491740914
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

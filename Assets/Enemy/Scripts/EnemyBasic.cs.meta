@@ -1,2 +1,13 @@
 fileFormatVersion: 2
 guid: 8933d98f92fa1854ab36ab6374c2062a
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - tripleShot: {fileID: 7609503433139325167, guid: 37cdbe6ee5e7d1541b6e75bba999678d, type: 3}
+  - shield: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

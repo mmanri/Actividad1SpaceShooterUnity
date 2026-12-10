@@ -180,6 +180,8 @@ MonoBehaviour:
   shotPrefab: {fileID: 2168418255460538612, guid: 541d6a68d3963d746bd01064f0d00fa7, type: 3}
   shotPosition: {fileID: 7235213235379175197}
   tripleShot: {fileID: 7609503433139325167, guid: 37cdbe6ee5e7d1541b6e75bba999678d, type: 3}
+  shield: {fileID: 3209891210478151492, guid: fe1eb7f821a2ae14d97b5b58f4586645, type: 3}
+  rapidFire: {fileID: 8415990523070071289, guid: b4976bcb3fdb29043bb27ed2d04fd12b, type: 3}
 --- !u!1 &6856642504567722311
 GameObject:
   m_ObjectHideFlags: 0

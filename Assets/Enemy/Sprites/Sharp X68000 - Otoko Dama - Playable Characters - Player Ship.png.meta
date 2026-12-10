@@ -1,0 +1,2212 @@
+fileFormatVersion: 2
+guid: 066d54f931257f54cbdd48d4a3909b91
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8594582365095372495
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_0
+  - first:
+      213: 4312016209825193739
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_1
+  - first:
+      213: -7741612730622989242
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_2
+  - first:
+      213: 8174887678427694834
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_3
+  - first:
+      213: 5259854113749519704
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_4
+  - first:
+      213: -7102960374103892263
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_5
+  - first:
+      213: -3313965228424376641
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_6
+  - first:
+      213: 7018372591960502731
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_7
+  - first:
+      213: 7288780508208221720
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_8
+  - first:
+      213: 8660010028469679335
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_9
+  - first:
+      213: 8386044628603444606
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_10
+  - first:
+      213: 6295498902321435615
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_11
+  - first:
+      213: 7834674048004064892
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_12
+  - first:
+      213: -9218476179493504220
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_13
+  - first:
+      213: 671534724182200206
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_14
+  - first:
+      213: -8989761258254427453
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_15
+  - first:
+      213: 1151613790825551433
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_16
+  - first:
+      213: -7449274366711442530
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_17
+  - first:
+      213: 3631745396998624649
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_18
+  - first:
+      213: -229070115647693812
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_19
+  - first:
+      213: 1167877539972717191
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_20
+  - first:
+      213: 3934672765066997187
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_21
+  - first:
+      213: 7582346323001068136
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_22
+  - first:
+      213: -8009633489676980717
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_23
+  - first:
+      213: 8878023135581044571
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_24
+  - first:
+      213: 2213643373417251632
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_25
+  - first:
+      213: 3663759098821330744
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_26
+  - first:
+      213: -8998435840399036572
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_27
+  - first:
+      213: 1316083622071895685
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_28
+  - first:
+      213: -8521603239680574157
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_29
+  - first:
+      213: 5670658794974312976
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_30
+  - first:
+      213: 8945125227419281886
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_31
+  - first:
+      213: -6256961244345581665
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_32
+  - first:
+      213: -5350455846968299707
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_33
+  - first:
+      213: -1260966663822108826
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_34
+  - first:
+      213: 1126241428139371791
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_35
+  - first:
+      213: -3268510833724764891
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_36
+  - first:
+      213: -1596959073121655848
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_37
+  - first:
+      213: -2568889590705702597
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_38
+  - first:
+      213: -6379092742486624750
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_39
+  - first:
+      213: 4549529368022376529
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_40
+  - first:
+      213: 8646458550959664153
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_41
+  - first:
+      213: 4117134415807736210
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_42
+  - first:
+      213: 6761195364054591410
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_43
+  - first:
+      213: -7011122877672881942
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_44
+  - first:
+      213: 7352323100193439489
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_45
+  - first:
+      213: 4397356067272051294
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_46
+  - first:
+      213: 8888533250600105626
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_47
+  - first:
+      213: -8460528836179405260
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_48
+  - first:
+      213: 7700966031370266070
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_49
+  - first:
+      213: 2030541691832913577
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_50
+  - first:
+      213: 5063748147036564475
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_51
+  - first:
+      213: 3970299726692189265
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_52
+  - first:
+      213: 6298919600628874131
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_53
+  - first:
+      213: 3191585893202406319
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_54
+  - first:
+      213: 4650368730682858131
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_55
+  - first:
+      213: -4759486174341197509
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_56
+  - first:
+      213: 548549851169742498
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_57
+  - first:
+      213: 3802677292062748299
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_58
+  - first:
+      213: -8446676572660564491
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_59
+  - first:
+      213: 8498626244042186398
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_60
+  - first:
+      213: 6977669252964586076
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_61
+  - first:
+      213: -7243192434533575870
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_62
+  - first:
+      213: 4702277408901254745
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_63
+  - first:
+      213: 6482697535320166442
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_64
+  - first:
+      213: 5566262714456257328
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_65
+  - first:
+      213: 3832305053421963907
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_66
+  - first:
+      213: 7769420520515525017
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_67
+  - first:
+      213: 1189165367585218156
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_68
+  - first:
+      213: -7133190543360035923
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_69
+  - first:
+      213: -6685815486796210712
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_70
+  - first:
+      213: -5612646820805182119
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_71
+  - first:
+      213: -6752122569886624032
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_72
+  - first:
+      213: -2421767988618810674
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_73
+  - first:
+      213: 7292437259323610037
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_74
+  - first:
+      213: -4814613936239803970
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_75
+  - first:
+      213: 254551360681587939
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_76
+  - first:
+      213: 9210671190718335490
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_77
+  - first:
+      213: 7969247007717165991
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_78
+  - first:
+      213: -7174213912831084959
+    second: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 40
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13957afffd8e9b880800000000000000
+      internalID: -8594582365095372495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_1
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 40
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f5b5495eb57db30800000000000000
+      internalID: 4312016209825193739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_2
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 40
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c23920d34409490800000000000000
+      internalID: -7741612730622989242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_3
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 40
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f68667f709037170800000000000000
+      internalID: 8174887678427694834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_4
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 40
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85dca64d271cef840800000000000000
+      internalID: 5259854113749519704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_5
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 58
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9de9cdf3c273d6d90800000000000000
+      internalID: -7102960374103892263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_6
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 58
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbec4c1de2e6202d0800000000000000
+      internalID: -3313965228424376641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_7
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 58
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc1b42dffa4466160800000000000000
+      internalID: 7018372591960502731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_8
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 59
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81eca8d2143f62560800000000000000
+      internalID: 7288780508208221720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_9
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 58
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4714afc398e2870800000000000000
+      internalID: 8660010028469679335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_10
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 58
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d1b769827316470800000000000000
+      internalID: 8386044628603444606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_11
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 58
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd31bbc85ea1e5750800000000000000
+      internalID: 6295498902321435615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_12
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 40
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c76014a698a5abc60800000000000000
+      internalID: 7834674048004064892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_13
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 39
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42bb3ee91c4611080800000000000000
+      internalID: -9218476179493504220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_14
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 38
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f48311645c15900800000000000000
+      internalID: 671534724182200206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_15
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 38
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca1d22f3c3fd3380800000000000000
+      internalID: -8989761258254427453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_16
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 38
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946199824aa5bff00800000000000000
+      internalID: 1151613790825551433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_17
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 38
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93ddb17e6cde9890800000000000000
+      internalID: -7449274366711442530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_18
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 26
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98553ce523d866230800000000000000
+      internalID: 3631745396998624649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_19
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 26
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c592881fd22dcf0800000000000000
+      internalID: -229070115647693812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_20
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 24
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a1b375f62253010800000000000000
+      internalID: 1167877539972717191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_21
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 26
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cde8357804ca9630800000000000000
+      internalID: 3934672765066997187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_22
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 26
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ac77acec7e93960800000000000000
+      internalID: 7582346323001068136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_23
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 26
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31e2bba27c018d090800000000000000
+      internalID: -8009633489676980717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_24
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 24
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ff1080103153b70800000000000000
+      internalID: 8878023135581044571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_25
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 26
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 033cee37be078be10800000000000000
+      internalID: 2213643373417251632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_26
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 26
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 837c9db2d7948d230800000000000000
+      internalID: 3663759098821330744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_27
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 26
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f2fd667422f1380800000000000000
+      internalID: -8998435840399036572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_28
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 26
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5860e44d41ba34210800000000000000
+      internalID: 1316083622071895685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_29
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 26
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33d750eb00f2db980800000000000000
+      internalID: -8521603239680574157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_30
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 26
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a73ec212a32be40800000000000000
+      internalID: 5670658794974312976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_31
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 26
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed926b34008732c70800000000000000
+      internalID: 8945125227419281886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_32
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 26
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f356926eeca29a0800000000000000
+      internalID: -6256961244345581665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_33
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 26
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54fea0f41cc5fb5b0800000000000000
+      internalID: -5350455846968299707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_34
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 26
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66716490085208ee0800000000000000
+      internalID: -1260966663822108826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_35
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 15
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d639f9c9631af00800000000000000
+      internalID: 1126241428139371791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_36
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 26
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52dc15bc6bae3a2d0800000000000000
+      internalID: -3268510833724764891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_37
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 15
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d32fbd1f2676d9e0800000000000000
+      internalID: -1596959073121655848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_38
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 5
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39b9ce1788795cd0800000000000000
+      internalID: -2568889590705702597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_39
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 13
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216ffc6d2f8e877a0800000000000000
+      internalID: -6379092742486624750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_40
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 13
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1506e241bdc232f30800000000000000
+      internalID: 4549529368022376529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_41
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 15
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ce61fbd346ef770800000000000000
+      internalID: 8646458550959664153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_42
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 15
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29961ca00fff22930800000000000000
+      internalID: 4117134415807736210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_43
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 15
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b7ed7b7c5794dd50800000000000000
+      internalID: 6761195364054591410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_44
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 5
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae081b7a3ec73be90800000000000000
+      internalID: -7011122877672881942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_45
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 15
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10fbde4c7e2b80660800000000000000
+      internalID: 7352323100193439489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_46
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 14
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ac8a48b0c860d30800000000000000
+      internalID: 4397356067272051294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_47
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 15
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a967440e5e96a5b70800000000000000
+      internalID: 8888533250600105626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_48
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 15
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 436d39b69d9269a80800000000000000
+      internalID: -8460528836179405260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_49
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 5
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d5ac27ddc35fda60800000000000000
+      internalID: 7700966031370266070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_50
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 15
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae425319eeed2c10800000000000000
+      internalID: 2030541691832913577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_51
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 15
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfb28206c1c064640800000000000000
+      internalID: 5063748147036564475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_52
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 15
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 154815dd096591730800000000000000
+      internalID: 3970299726692189265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_53
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 15
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39bba30f0024a6750800000000000000
+      internalID: 6298919600628874131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_54
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 5
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fab2a7ac57aca4c20800000000000000
+      internalID: 3191585893202406319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_55
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a9feac8bd698040800000000000000
+      internalID: 4650368730682858131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_56
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 3
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3192019a88e2fdb0800000000000000
+      internalID: -4759486174341197509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_57
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 3
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aed09cee27dc9700800000000000000
+      internalID: 548549851169742498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_58
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 3
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e28d489d2d5c430800000000000000
+      internalID: 3802677292062748299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_59
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 5
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fdf3f9d86067ca80800000000000000
+      internalID: -8446676572660564491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_60
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 5
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e52f29a8f21f570800000000000000
+      internalID: 8498626244042186398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_61
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 5
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c529e1f5739a5d060800000000000000
+      internalID: 6977669252964586076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_62
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24354db5bd20b7b90800000000000000
+      internalID: -7243192434533575870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_63
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e47e0c368d14140800000000000000
+      internalID: 4702277408901254745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_64
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 3
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a201f03cf0b27f950800000000000000
+      internalID: 6482697535320166442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_65
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 5
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 033baad82765f3d40800000000000000
+      internalID: 5566262714456257328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_66
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 5
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a862444251f2530800000000000000
+      internalID: 3832305053421963907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_67
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 5
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99955fb9cc682db60800000000000000
+      internalID: 7769420520515525017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_68
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e1d12f993c08010800000000000000
+      internalID: 1189165367585218156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_69
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da379db7ef0d10d90800000000000000
+      internalID: -7133190543360035923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_70
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8edd4bbdc363733a0800000000000000
+      internalID: -6685815486796210712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_71
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 5
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d7e2c147fdb12b0800000000000000
+      internalID: -5612646820805182119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_72
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e692060c44ab42a0800000000000000
+      internalID: -6752122569886624032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_73
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecaa6fd68d6246ed0800000000000000
+      internalID: -2421767988618810674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_74
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b39ec4ec01f33560800000000000000
+      internalID: 7292437259323610037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_75
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb108c7422e0f2db0800000000000000
+      internalID: -4814613936239803970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_76
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e4b4862d19588300800000000000000
+      internalID: 254551360681587939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_77
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ac0b1d5a0e2df70800000000000000
+      internalID: 9210671190718335490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_78
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab835e3ee3789e60800000000000000
+      internalID: 7969247007717165991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_79
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 3
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 166b907f472107c90800000000000000
+      internalID: -7174213912831084959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_0: -8594582365095372495
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_1: 4312016209825193739
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_10: 8386044628603444606
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_11: 6295498902321435615
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_12: 7834674048004064892
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_13: -9218476179493504220
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_14: 671534724182200206
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_15: -8989761258254427453
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_16: 1151613790825551433
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_17: -7449274366711442530
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_18: 3631745396998624649
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_19: -229070115647693812
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_2: -7741612730622989242
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_20: 1167877539972717191
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_21: 3934672765066997187
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_22: 7582346323001068136
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_23: -8009633489676980717
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_24: 8878023135581044571
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_25: 2213643373417251632
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_26: 3663759098821330744
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_27: -8998435840399036572
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_28: 1316083622071895685
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_29: -8521603239680574157
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_3: 8174887678427694834
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_30: 5670658794974312976
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_31: 8945125227419281886
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_32: -6256961244345581665
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_33: -5350455846968299707
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_34: -1260966663822108826
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_35: 1126241428139371791
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_36: -3268510833724764891
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_37: -1596959073121655848
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_38: -2568889590705702597
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_39: -6379092742486624750
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_4: 5259854113749519704
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_40: 4549529368022376529
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_41: 8646458550959664153
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_42: 4117134415807736210
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_43: 6761195364054591410
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_44: -7011122877672881942
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_45: 7352323100193439489
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_46: 4397356067272051294
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_47: 8888533250600105626
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_48: -8460528836179405260
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_49: 7700966031370266070
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_5: -7102960374103892263
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_50: 2030541691832913577
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_51: 5063748147036564475
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_52: 3970299726692189265
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_53: 6298919600628874131
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_54: 3191585893202406319
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_55: 4650368730682858131
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_56: -4759486174341197509
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_57: 548549851169742498
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_58: 3802677292062748299
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_59: -8446676572660564491
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_6: -3313965228424376641
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_60: 8498626244042186398
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_61: 6977669252964586076
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_62: -7243192434533575870
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_63: 4702277408901254745
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_64: 6482697535320166442
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_65: 5566262714456257328
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_66: 3832305053421963907
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_67: 7769420520515525017
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_68: 1189165367585218156
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_69: -7133190543360035923
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_7: 7018372591960502731
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_70: -6685815486796210712
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_71: -5612646820805182119
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_72: -6752122569886624032
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_73: -2421767988618810674
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_74: 7292437259323610037
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_75: -4814613936239803970
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_76: 254551360681587939
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_77: 9210671190718335490
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_78: 7969247007717165991
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_79: -7174213912831084959
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_8: 7288780508208221720
+      Sharp X68000 - Otoko Dama - Playable Characters - Player Ship_9: 8660010028469679335
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -10,6 +10,7 @@ public class EnemyInstantiator : MonoBehaviour
     [SerializeField] GameObject enemyPrefab;
     [SerializeField] GameObject enemyPrefab1;
     [SerializeField] GameObject enemyPrefab2;
+    [SerializeField] GameObject enemyPrefab3;
 
     [Header("SpawnArea")]
     [SerializeField] Transform topLeft;
@@ -30,16 +31,20 @@ public class EnemyInstantiator : MonoBehaviour
             float randY = Random.Range(topLeft.position.y, bottomRight.position.y);
 
             Vector3 instantiationPosition = new Vector3(randX, randY, 0f);
-            int roll = Random.Range(0, 2);
-
-            print(roll);
+            int roll = Random.Range(0, levels.level);
             switch (roll)
             {
                 case 0:
-                    Instantiate(enemyPrefab1, instantiationPosition, Quaternion.identity);
+                    Instantiate(enemyPrefab, instantiationPosition, Quaternion.identity);
                     break;
                 case 1:
+                    Instantiate(enemyPrefab1, instantiationPosition, Quaternion.identity);
+                    break;
+                case 2:
                     Instantiate(enemyPrefab2, instantiationPosition, Quaternion.identity);
+                    break;
+                case 3:
+                    Instantiate(enemyPrefab3, instantiationPosition, Quaternion.identity);
                     break;
                 default:
                     Instantiate(enemyPrefab, instantiationPosition, Quaternion.identity);
