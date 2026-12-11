@@ -13,7 +13,6 @@ GameObject:
   - component: {fileID: 7096166796121090367}
   - component: {fileID: 1535407022384998110}
   - component: {fileID: -7784305595077438700}
-  - component: {fileID: -1420658362979777482}
   m_Layer: 0
   m_Name: Shot
   m_TagString: playerBullet
@@ -51,6 +50,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Shot
   speed: 5
   shotSound: {fileID: 8300000, guid: 35f1c809d04adda48b9de13f44579991, type: 3}
+  explosion: {fileID: 905392375975173890, guid: fb3d909432f16e64780713c86b026434, type: 3}
 --- !u!50 &7096166796121090367
 Rigidbody2D:
   serializedVersion: 5
@@ -212,28 +212,6 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
---- !u!95 &-1420658362979777482
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2168418255460538612}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 5d25e72f41fab41489210da1389fbe25, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &4534483577750774491
 GameObject:
   m_ObjectHideFlags: 0

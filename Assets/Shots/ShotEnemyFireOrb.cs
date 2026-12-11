@@ -6,6 +6,7 @@ public class ShotEnemyOrb : MonoBehaviour
     private Vector3 dir;
     private AudioSource sound;
     [SerializeField] private AudioClip shotSound;
+    [SerializeField] GameObject explosion;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -27,6 +28,7 @@ public class ShotEnemyOrb : MonoBehaviour
         }
         if (collision.tag == "player" || collision.tag == "playerBullet")
         {
+            Instantiate(explosion, transform.position, Quaternion.identity);
             Destroy(gameObject);
         }
         else if (collision.tag == "limit")

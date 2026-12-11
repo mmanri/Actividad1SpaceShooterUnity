@@ -5,6 +5,7 @@ public class Shot : MonoBehaviour
     [SerializeField] float speed = 20f;
     private AudioSource sound;
     [SerializeField] private AudioClip shotSound;
+    [SerializeField] GameObject explosion;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -18,6 +19,7 @@ public class Shot : MonoBehaviour
     {
         if (collision.tag == "enemy") 
         {
+            Instantiate(explosion, transform.position, Quaternion.identity);
             Destroy(gameObject);
         }
         else if (collision.tag == "limit")

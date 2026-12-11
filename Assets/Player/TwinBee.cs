@@ -14,7 +14,6 @@ public class TwinBee : MonoBehaviour
     [Header("Input Actions")]
     [SerializeField] InputActionReference move;
     [SerializeField] InputActionReference shot;
-    [SerializeField] InputActionReference bomb;
 
     [Header("UI")]
     [SerializeField] Image Life;
@@ -48,7 +47,6 @@ public class TwinBee : MonoBehaviour
     {
         move.action.Enable();
         shot.action.Enable();
-        bomb.action.Enable();
 
         move.action.performed += OnMove;
         move.action.started += OnMove;
@@ -163,7 +161,6 @@ public class TwinBee : MonoBehaviour
     {
         move.action.Disable();
         shot.action.Disable();
-        bomb.action.Disable();
 
         move.action.performed  -= OnMove;
         move.action.started -= OnMove;

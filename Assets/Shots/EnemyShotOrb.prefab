@@ -113,6 +113,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ShotEnemyFireDiagonal
   speed: 10
   shotSound: {fileID: 8300000, guid: 4e9e1e4c9dc8b394db42a61fab7068af, type: 3}
+  explosion: {fileID: 905392375975173890, guid: fb3d909432f16e64780713c86b026434, type: 3}
 --- !u!82 &-3123826639832960023
 AudioSource:
   m_ObjectHideFlags: 0

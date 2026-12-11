@@ -33,7 +33,7 @@ public class Levels : MonoBehaviour
                 {
                     level = 2;
                     levelUI.text = level.ToString();
-                    enemiesLeft = 1;
+                    enemiesLeft = 10;
                     enemiesUI.text = enemiesLeft.ToString();
                 }
                 break;
@@ -42,7 +42,7 @@ public class Levels : MonoBehaviour
                 {
                     level = 3;
                     levelUI.text = level.ToString();
-                    enemiesLeft = 1;
+                    enemiesLeft = 12;
                     enemiesUI.text = enemiesLeft.ToString();
                 }
                 break;
@@ -51,7 +51,7 @@ public class Levels : MonoBehaviour
                 {
                     level = 4;
                     levelUI.text = level.ToString();
-                    enemiesLeft = 1;
+                    enemiesLeft = 15;
                     enemiesUI.text = enemiesLeft.ToString();
                 }
                 break;
