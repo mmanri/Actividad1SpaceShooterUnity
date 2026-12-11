@@ -83,10 +83,6 @@ public class EnemyBoss: MonoBehaviour
         {
             dir.x = dir.x * -1;
         }
-        if (collision.tag == "limit")
-        {
-            Destroy(gameObject);
-        }
 
     }
 

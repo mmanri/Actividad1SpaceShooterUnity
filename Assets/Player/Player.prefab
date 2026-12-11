@@ -92,6 +92,75 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!1 &2023959323382677074
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4968195659070346528}
+  - component: {fileID: 3592279187018570852}
+  m_Layer: 6
+  m_Name: LimitCollider
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4968195659070346528
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2023959323382677074}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4293837442754152523}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!70 &3592279187018570852
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2023959323382677074}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_Size: {x: 1.5, y: 1.32}
+  m_Direction: 0
 --- !u!1 &5414708483982085500
 GameObject:
   m_ObjectHideFlags: 0
@@ -222,6 +291,7 @@ Transform:
   - {fileID: 4687054117827239425}
   - {fileID: 1803721906642301298}
   - {fileID: 1349222015890182082}
+  - {fileID: 4968195659070346528}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &3349887440008121322
@@ -292,7 +362,7 @@ Rigidbody2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8154534780325371089}
-  m_BodyType: 1
+  m_BodyType: 0
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
@@ -310,7 +380,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!114 &276166055694634331
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -329,7 +399,6 @@ MonoBehaviour:
   shotPosition3: {fileID: 1803721906642301298}
   move: {fileID: 4316427923547387483, guid: 63bcd640daade334ba62123ae19ac847, type: 3}
   shot: {fileID: -1066536684936432808, guid: 63bcd640daade334ba62123ae19ac847, type: 3}
-  bomb: {fileID: -1462119258028881701, guid: 63bcd640daade334ba62123ae19ac847, type: 3}
   Life: {fileID: 0}
   Life1: {fileID: 0}
   Life2: {fileID: 0}
@@ -337,6 +406,9 @@ MonoBehaviour:
   tripleShot: 0
   tripleShotTimer: 0
   shield: 0
+  rapidFire: 0
+  rapidFireTimer: 0
+  speed: 10
   playerLives: 0
   gameOver: 0
 --- !u!70 &5493746904344347488
@@ -374,5 +446,5 @@ CapsuleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_Size: {x: 1.36, y: 0.84}
+  m_Size: {x: 0.89, y: 0.71}
   m_Direction: 0
