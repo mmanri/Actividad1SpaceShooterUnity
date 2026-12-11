@@ -10,14 +10,15 @@ TagManager:
   - playerBullet
   - enemiesLeft
   - lateral
+  - win
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Limits
   - Water
   - UI
-  - 
+  - PlayerLimit
   - 
   - 
   - 

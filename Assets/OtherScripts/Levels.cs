@@ -1,6 +1,7 @@
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.UIElements;
 
 public class Levels : MonoBehaviour
 {
@@ -8,9 +9,10 @@ public class Levels : MonoBehaviour
 
     [SerializeField] TMP_Text levelUI;
     [SerializeField] TMP_Text enemiesUI;
+    [SerializeField] TMP_Text enemiesText;
 
     public int level = 1;
-    public int enemiesLeft = 8;
+    public int enemiesLeft = 1;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -23,6 +25,7 @@ public class Levels : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+
         switch (level)
         {
             case 1:
@@ -30,7 +33,7 @@ public class Levels : MonoBehaviour
                 {
                     level = 2;
                     levelUI.text = level.ToString();
-                    enemiesLeft = 10;
+                    enemiesLeft = 1;
                     enemiesUI.text = enemiesLeft.ToString();
                 }
                 break;
@@ -39,7 +42,7 @@ public class Levels : MonoBehaviour
                 {
                     level = 3;
                     levelUI.text = level.ToString();
-                    enemiesLeft = 12;
+                    enemiesLeft = 1;
                     enemiesUI.text = enemiesLeft.ToString();
                 }
                 break;
@@ -48,7 +51,7 @@ public class Levels : MonoBehaviour
                 {
                     level = 4;
                     levelUI.text = level.ToString();
-                    enemiesLeft = 15;
+                    enemiesLeft = 1;
                     enemiesUI.text = enemiesLeft.ToString();
                 }
                 break;
@@ -57,7 +60,8 @@ public class Levels : MonoBehaviour
                 {
                     level = 5;
                     levelUI.text = level.ToString();
-                    enemiesUI.text = "Only the boss!";
+                    enemiesUI.enabled = false;
+                    enemiesText.text = "Kill the Boss";
                 }
                 break;
         }

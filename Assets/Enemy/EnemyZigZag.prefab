@@ -140,7 +140,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyZigZag
   speed: 8
-  fireTime: 3
+  fireTime: 1
   shotPrefab: {fileID: 2168418255460538612, guid: 541d6a68d3963d746bd01064f0d00fa7, type: 3}
   shotPosition: {fileID: 5803489794397701237}
   tripleShot: {fileID: 7609503433139325167, guid: 37cdbe6ee5e7d1541b6e75bba999678d, type: 3}

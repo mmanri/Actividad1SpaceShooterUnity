@@ -31,15 +31,17 @@ public class TwinBee : MonoBehaviour
     public bool rapidFire;
     public float rapidFireTimer;
 
+    [SerializeField] float speed = 10f;
     public int playerLives;
     private float shotDelay;
     private float initialDelay;
+    private Rigidbody2D rb;
 
     public bool gameOver;
 
     private void Awake()
     {
-        
+        rb = GetComponent<Rigidbody2D>();
     }
 
     private void OnEnable()
@@ -112,13 +114,13 @@ public class TwinBee : MonoBehaviour
             }
         }
 
-         //movement
-        transform.position += (Vector3)(rawmovement * 10f) * Time.deltaTime;
+        //movement
+        rb.linearVelocity = rawmovement * speed;
 
         //gameover
         if (gameOver)
         {
-           // OnDisable();
+           OnDisable();
         }
     }
 

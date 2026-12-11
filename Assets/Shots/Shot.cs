@@ -3,12 +3,15 @@ using UnityEngine;
 public class Shot : MonoBehaviour
 {
     [SerializeField] float speed = 20f;
+    private AudioSource sound;
+    [SerializeField] private AudioClip shotSound;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-       
+       sound = GetComponent<AudioSource>();
+        sound.PlayOneShot(shotSound);
     }
 
     private void OnTriggerEnter2D(Collider2D collision)

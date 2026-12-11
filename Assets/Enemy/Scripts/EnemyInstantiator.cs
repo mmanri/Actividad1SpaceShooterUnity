@@ -11,7 +11,8 @@ public class EnemyInstantiator : MonoBehaviour
     [SerializeField] GameObject enemyPrefab1;
     [SerializeField] GameObject enemyPrefab2;
     [SerializeField] GameObject enemyPrefab3;
-    [SerializeField] GameObject enemyPrefab4;
+    [SerializeField] GameObject bossPrefab;
+    private bool bossNotSpawned = true;
 
     [Header("SpawnArea")]
     [SerializeField] Transform topLeft;
@@ -25,14 +26,14 @@ public class EnemyInstantiator : MonoBehaviour
 
     IEnumerator InstantiateCoroutine()
     {
-        while (true)
+        while (bossNotSpawned)
         {
-            yield return new WaitForSeconds(Random.Range(0.9f,1.5f));
+            yield return new WaitForSeconds(Random.Range(0.9f,1.2f));
             float randX = Random.Range(topLeft.position.x, bottomRight.position.x);
             float randY = Random.Range(topLeft.position.y, bottomRight.position.y);
 
             Vector3 instantiationPosition = new Vector3(randX, randY, 0f);
-            int roll = Random.Range(0, levels.level);
+            int roll = Random.Range(0, levels.level+1);
             switch (roll)
             {
                 case 0:
@@ -47,9 +48,11 @@ public class EnemyInstantiator : MonoBehaviour
                 case 3:
                     Instantiate(enemyPrefab3, instantiationPosition, Quaternion.identity);
                     break;
-                case 4:
-                    Instantiate(enemyPrefab4, instantiationPosition, Quaternion.identity);
+                case 5:
+                    Instantiate(bossPrefab, instantiationPosition, Quaternion.identity);
+                    bossNotSpawned = false;
                     break;
+
                 default:
                     Instantiate(enemyPrefab, instantiationPosition, Quaternion.identity);
                     break;
